@@ -28,4 +28,4 @@ A native Android quiz application that generates dynamic questions in real-time 
 
 ## Built By
 
-Mathias
+Mathias Moore
