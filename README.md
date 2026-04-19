@@ -18,13 +18,12 @@ A native Android quiz application that generates dynamic questions in real-time 
 - MediaPlayer & SoundPool for audio
 
 ## Running the Project
-
 1. Clone the repo
 2. Open in Android Studio
 3. Connect a device or start an emulator
-4. Hit Run
-
-> API access is pre-configured — no setup required.
+4. Get a free API key from [Google AI Studio](https://aistudio.google.com/app/apikey) (takes 30 seconds)
+5. In `AnthropicClient.java`, replace `YOUR_API_KEY_HERE` with your key
+6. Hit Run
 
 ## Built By
 
