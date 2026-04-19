@@ -10,7 +10,7 @@ import okhttp3.*;
 
 public class AnthropicClient {
 
-    private static final String API_KEY = "AIzaSyBIqjXVKZHyIVPwVdW_2Ji2foZEg9xkf0c";
+    private static final String API_KEY = "YOUR_API_KEY_HERE";
     private static final String API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=" + API_KEY;
     public interface QuizCallback {
         void onSuccess(List<Question> questions);
